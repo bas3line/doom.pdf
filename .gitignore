@@ -1,0 +1,5 @@
+build/
+wad/
+emsdk/
+node_modules/
+*.mp4
